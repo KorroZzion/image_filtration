@@ -1,0 +1,31 @@
+{
+  "id": "reiter2019_bhc",
+  "authors": [
+    "Michael Reiter",
+    "Fabrício Borges de Oliveira",
+    "Markus Bartscher",
+    "Christian Gusenbauer",
+    "Johann Kastner"
+  ],
+  "year": 2019,
+  "title": "Case Study of Empirical Beam Hardening Correction Methods for Dimensional X-ray Computed Tomography Using a Dedicated Multi-material Reference Standard",
+  "journal": "Journal of Nondestructive Evaluation 38, 10",
+  "doi": "10.1007/s10921-018-0548-3",
+  "landing_url": "https://link.springer.com/article/10.1007/s10921-018-0548-3",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10921-018-0548-3.pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://link.springer.com/article/10.1007/s10921-018-0548-3",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "medium",
+  "required_data": "projections",
+  "group": "other_relevant",
+  "directory": "other_relevant/reiter2019_bhc",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

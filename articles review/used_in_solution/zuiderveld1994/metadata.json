@@ -1,0 +1,36 @@
+{
+  "id": "zuiderveld1994",
+  "authors": [
+    "Karel Zuiderveld"
+  ],
+  "year": 1994,
+  "title": "Contrast Limited Adaptive Histogram Equalization",
+  "journal": "Graphics Gems IV, chapter VIII.5, 474–485; Academic Press; book chapter",
+  "doi": null,
+  "landing_url": "https://www.cse.unr.edu/~bebis/CS474/StudentPaperPresentations/Constrast-Limited%20Adaptive%20Histogram%20Enhancement.pdf",
+  "pdf_url": "https://www.cse.unr.edu/~bebis/CS474/StudentPaperPresentations/Constrast-Limited%20Adaptive%20Histogram%20Enhancement.pdf",
+  "license": "unverified",
+  "license_evidence_url": "https://www.cse.unr.edu/~bebis/CS474/StudentPaperPresentations/Constrast-Limited%20Adaptive%20Histogram%20Enhancement.pdf",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "implementation_status": "library",
+  "code_refs": [
+    {
+      "path": "experiments/surface_research/right_boundary_study.py",
+      "line": 92,
+      "note": "2D equalize_adapthist после NLM; kernel_size=64, clip_limit=.01."
+    },
+    {
+      "path": "experiments/surface_research/right_boundary_study.py",
+      "line": 98,
+      "note": "Raw-profile refinement остаётся на исходном fit_raw."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/zuiderveld1994",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

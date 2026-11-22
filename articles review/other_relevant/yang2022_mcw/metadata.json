@@ -1,0 +1,29 @@
+{
+  "id": "yang2022_mcw",
+  "authors": [
+    "Xiuyuan Yang",
+    "Wenjuan Sun",
+    "Claudiu L. Giusca"
+  ],
+  "year": 2022,
+  "title": "An automated surface determination approach for computed tomography",
+  "journal": "NDT & E International 131, 102697",
+  "doi": "10.1016/j.ndteint.2022.102697",
+  "landing_url": "https://doi.org/10.1016/j.ndteint.2022.102697",
+  "pdf_url": "https://eprintspublications.npl.co.uk/9521/1/eid9521.pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://www.researchgate.net/publication/362279870_An_automated_surface_determination_approach_for_computed_tomography",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "medium",
+  "required_data": "TIFF",
+  "group": "other_relevant",
+  "directory": "other_relevant/yang2022_mcw",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "otsu1979",
+  "authors": [
+    "Nobuyuki Otsu"
+  ],
+  "year": 1979,
+  "title": "A Threshold Selection Method from Gray-Level Histograms",
+  "journal": "IEEE Transactions on Systems, Man, and Cybernetics, 9(1), 62–66",
+  "doi": "10.1109/TSMC.1979.4310076",
+  "landing_url": "https://doi.org/10.1109/TSMC.1979.4310076",
+  "pdf_url": "https://skynet.ecn.purdue.edu/~ace/vip/A_Threshold_Selection_Method_from_Gray-Level_Histograms_otsu.pdf",
+  "license": "unverified",
+  "license_evidence_url": "https://doi.org/10.1109/TSMC.1979.4310076",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "implementation_status": "baseline",
+  "code_refs": [
+    {
+      "path": "main.cpp",
+      "line": 344,
+      "note": "Собственный histogram Otsu threshold."
+    },
+    {
+      "path": "main.cpp",
+      "line": 418,
+      "note": "Максимизация between-class variance."
+    },
+    {
+      "path": "main.cpp",
+      "line": 908,
+      "note": "OpenCV THRESH_OTSU для support seed."
+    },
+    {
+      "path": "experiments/surface_research/boundary_study.py",
+      "line": 73,
+      "note": "scikit-image threshold_otsu для исходной маски."
+    },
+    {
+      "path": "experiments/surface_research/right_boundary_study.py",
+      "line": 27,
+      "note": "Полный срез задаёт грубую поисковую опору."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/otsu1979",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

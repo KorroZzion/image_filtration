@@ -1,0 +1,28 @@
+{
+  "id": "ketcham2019_pvb",
+  "authors": [
+    "R. A. Ketcham",
+    "A. S. Mote"
+  ],
+  "year": 2019,
+  "title": "Accurate Measurement of Small Features in X-Ray CT Data Volumes, Demonstrated Using Gold Grains",
+  "journal": "Journal of Geophysical Research: Solid Earth 124(4), 3508–3529",
+  "doi": "10.1029/2018JB017083",
+  "landing_url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB017083",
+  "pdf_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2018JB017083",
+  "license": "©2019 American Geophysical Union. All Rights Reserved.",
+  "license_url": "https://www.agu.org/publications/authors/policies-and-permissions",
+  "license_evidence_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2018JB017083",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "priority": "medium",
+  "required_data": "calibration",
+  "group": "other_relevant",
+  "directory": "other_relevant/ketcham2019_pvb",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

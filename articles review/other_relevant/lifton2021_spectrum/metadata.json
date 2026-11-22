@@ -1,0 +1,30 @@
+{
+  "id": "lifton2021_spectrum",
+  "authors": [
+    "Joseph J. Lifton",
+    "Andrew A. Malcolm"
+  ],
+  "year": 2021,
+  "title": "Estimating the Product of the X-ray Spectrum and Quantum Detection Efficiency of a CT System and Its Application to Beam Hardening Correction",
+  "journal": "Sensors 21(9), 3284",
+  "doi": "10.3390/s21093284",
+  "landing_url": "https://www.mdpi.com/1424-8220/21/9/3284",
+  "pdf_url": "https://eprints.soton.ac.uk/499577/1/sensors-21-03284.pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8126163/",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "medium",
+  "required_data": "calibration",
+  "group": "other_relevant",
+  "directory": "other_relevant/lifton2021_spectrum",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [
+    "https://www.mdpi.com/1424-8220/21/9/3284/pdf"
+  ],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

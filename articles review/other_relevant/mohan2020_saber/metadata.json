@@ -1,0 +1,29 @@
+{
+  "id": "mohan2020_saber",
+  "authors": [
+    "K. Aditya Mohan",
+    "Robert M. Panas",
+    "Jefferson A. Cuadra"
+  ],
+  "year": 2020,
+  "title": "SABER: A Systems Approach to Blur Estimation and Reduction in X-ray Imaging",
+  "journal": "IEEE Transactions on Image Processing 29, 7751–7764",
+  "doi": "10.1109/TIP.2020.3006339",
+  "landing_url": "https://arxiv.org/abs/1905.03935",
+  "pdf_url": "https://arxiv.org/pdf/1905.03935v2",
+  "license": "arXiv non-exclusive distribution license for the verified author PDF",
+  "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html",
+  "license_evidence_url": "https://arxiv.org/abs/1905.03935",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "priority": "medium",
+  "required_data": "calibration",
+  "group": "other_relevant",
+  "directory": "other_relevant/mohan2020_saber",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

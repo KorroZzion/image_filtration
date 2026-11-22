@@ -1,0 +1,40 @@
+{
+  "id": "darbon2008",
+  "authors": [
+    "Jérôme Darbon",
+    "Alexandre Cunha",
+    "Tony F. Chan",
+    "Stanley Osher",
+    "Grant J. Jensen"
+  ],
+  "year": 2008,
+  "title": "Fast nonlocal filtering applied to electron cryomicroscopy",
+  "journal": "2008 5th IEEE International Symposium on Biomedical Imaging: From Nano to Macro, 1331–1334",
+  "doi": "10.1109/ISBI.2008.4541250",
+  "landing_url": "https://doi.org/10.1109/ISBI.2008.4541250",
+  "pdf_url": "https://ww3.math.ucla.edu/camreport/cam08-01.pdf",
+  "license": "unverified",
+  "license_evidence_url": "https://scikit-image.org/docs/stable/api/skimage.restoration.html#skimage.restoration.denoise_nl_means",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "implementation_status": "library",
+  "code_refs": [
+    {
+      "path": "experiments/surface_research/right_boundary_study.py",
+      "line": 89,
+      "note": "denoise_nl_means с явно заданным fast_mode=True."
+    },
+    {
+      "path": "experiments/surface_research/right_boundary_study.py",
+      "line": 98,
+      "note": "После предложения вызывается adaptive_refine на fit_raw."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/darbon2008",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

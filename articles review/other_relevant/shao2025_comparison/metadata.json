@@ -1,0 +1,32 @@
+{
+  "id": "shao2025_comparison",
+  "authors": [
+    "Huan Shao",
+    "Federico Pirillo",
+    "Stefano Petrò",
+    "Giovanni Moroni"
+  ],
+  "year": 2025,
+  "title": "Comparative Analysis of Surface Determination Techniques in Coordinate Metrology with X-Ray Computed Tomography",
+  "journal": "International Journal of Automation Technology 19(6), 1016–1025",
+  "doi": "10.20965/ijat.2025.p1016",
+  "landing_url": "https://www.fujipress.jp/ijat/au/ijate001900061016/",
+  "pdf_url": "https://re.public.polimi.it/bitstream/11311/1299471/1/Comparative%20Analysis%20of%20Surface%20Determination%20Techniques%20in%20Coordinate%20Metrology%20with%20X-Ray%20Computed%20Tomography.pdf",
+  "alternative_pdf_urls": [
+    "https://re.public.polimi.it/retrieve/559ba963-6022-40f7-b70f-8805219cf61a/Comparative%20Analysis%20of%20Surface%20Determination%20Techniques%20in%20Coordinate%20Metrology%20with%20X-Ray%20Computed%20Tomography.pdf"
+  ],
+  "license": "CC BY-ND 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nd/4.0/",
+  "license_evidence_url": "https://www.fujipress.jp/ijat/au/ijate001900061016/",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "high",
+  "required_data": "calibration",
+  "group": "other_relevant",
+  "directory": "other_relevant/shao2025_comparison",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}
