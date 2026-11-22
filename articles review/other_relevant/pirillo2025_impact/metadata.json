@@ -1,0 +1,30 @@
+{
+  "id": "pirillo2025_impact",
+  "authors": [
+    "Federico Pirillo",
+    "Huan Shao",
+    "Stefano Petrò",
+    "Giovanni Moroni"
+  ],
+  "year": 2025,
+  "title": "Impact of surface determination techniques on dimensional and geometrical metrology using X-ray computed tomography",
+  "journal": "Materials Research Proceedings 57, 64–71",
+  "doi": "10.21741/9781644903735-8",
+  "landing_url": "https://mrforum.com/product/9781644903735-8/",
+  "pdf_url": "https://re.public.polimi.it/retrieve/05d98dcf-d7ad-40d1-bb0f-2cfbfe5f80db/Impact%20of%20surface%20determination%20techniques%20on%20dimensional%20and%20geometrical%20metrology%20using%20X-ray%20computed%20tomography.pdf",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "license_evidence_url": "https://mrforum.com/product/9781644903735-8/",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "high",
+  "required_data": "calibration",
+  "group": "other_relevant",
+  "directory": "other_relevant/pirillo2025_impact",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

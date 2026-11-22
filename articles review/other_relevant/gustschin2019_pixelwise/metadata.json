@@ -1,0 +1,33 @@
+{
+  "id": "gustschin2019_pixelwise",
+  "authors": [
+    "N. Gustschin",
+    "A. Gustschin",
+    "F. M. Epple",
+    "S. Allner",
+    "K. Achterhold",
+    "J. Herzen",
+    "F. Pfeiffer"
+  ],
+  "year": 2019,
+  "title": "Signal-to-thickness calibration and pixel-wise interpolation for beam-hardening artefact reduction in microCT",
+  "journal": "EPL 125, 38003",
+  "doi": "10.1209/0295-5075/125/38003",
+  "landing_url": "https://doi.org/10.1209/0295-5075/125/38003",
+  "pdf_url": "https://mediatum.ub.tum.de/doc/1538476/1538476.pdf",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "license_evidence_url": "https://mediatum.ub.tum.de/doc/1538476/1538476.pdf",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "medium",
+  "required_data": "calibration",
+  "group": "other_relevant",
+  "directory": "other_relevant/gustschin2019_pixelwise",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

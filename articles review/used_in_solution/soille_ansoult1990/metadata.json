@@ -1,0 +1,47 @@
+{
+  "id": "soille_ansoult1990",
+  "authors": [
+    "P. J. Soille",
+    "M. M. Ansoult"
+  ],
+  "year": 1990,
+  "title": "Automated basin delineation from digital elevation models using mathematical morphology",
+  "journal": "Signal Processing, 20(2), 171–182",
+  "doi": "10.1016/0165-1684(90)90127-K",
+  "landing_url": "https://doi.org/10.1016/0165-1684(90)90127-K",
+  "pdf_url": "https://people.cmm.minesparis.psl.eu/users/marcoteg/cv/publi_pdf/MM_refs/Soille/FillHoles_Soille90_1-s2.0-016516849090127K-main.pdf",
+  "license": "unverified",
+  "license_evidence_url": "https://scikit-image.org/docs/stable/api/skimage.segmentation.html#skimage.segmentation.watershed",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "implementation_status": "library",
+  "code_refs": [
+    {
+      "path": "experiments/surface_research/boundary_study.py",
+      "line": 81,
+      "note": "Старый 2D marker-controlled watershed."
+    },
+    {
+      "path": "experiments/surface_research/boundary_study.py",
+      "line": 356,
+      "note": "Старый 3D watershed на объёме."
+    },
+    {
+      "path": "experiments/surface_research/edge_seed_study.py",
+      "line": 142,
+      "note": "Новые маркеры, библиотечный watershed."
+    },
+    {
+      "path": "experiments/surface_research/envelope_method.py",
+      "line": 63,
+      "note": "Watershed для локальных envelope markers."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/soille_ansoult1990",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

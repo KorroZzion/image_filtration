@@ -1,0 +1,30 @@
+{
+  "id": "ontiveros2018_deriche",
+  "authors": [
+    "Sinué Ontiveros",
+    "Roberto Jiménez",
+    "José A. Yagüe-Fabra",
+    "Marta Torralba"
+  ],
+  "year": 2018,
+  "title": "Analysis of Surface Extraction Methods Based on Gradient Operators for Computed Tomography in Metrology Applications",
+  "journal": "Materials 11(8), 1461",
+  "doi": "10.3390/ma11081461",
+  "landing_url": "https://www.mdpi.com/1996-1944/11/8/1461",
+  "pdf_url": "https://www.mdpi.com/1996-1944/11/8/1461/pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6120033/",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "high",
+  "required_data": "TIFF",
+  "group": "other_relevant",
+  "directory": "other_relevant/ontiveros2018_deriche",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

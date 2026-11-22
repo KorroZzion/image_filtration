@@ -1,0 +1,46 @@
+{
+  "id": "kovesi2003",
+  "authors": [
+    "Peter Kovesi"
+  ],
+  "year": 2003,
+  "title": "Phase Congruency Detects Corners and Edges",
+  "journal": "Digital Image Computing: Techniques and Applications 2003 (DICTA2003), volume1, 309–318; CSIRO Publishing; conference paper",
+  "doi": null,
+  "landing_url": "https://research-repository.uwa.edu.au/en/publications/phase-congruency-detects-corners-and-edges/",
+  "pdf_url": "https://www.peterkovesi.com/papers/phasecorners.pdf",
+  "license": "unverified",
+  "license_evidence_url": "https://research-repository.uwa.edu.au/en/publications/phase-congruency-detects-corners-and-edges/",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "implementation_status": "baseline",
+  "code_refs": [
+    {
+      "path": "main.cpp",
+      "line": 2235,
+      "note": "Явный комментарий Kovesi2003: covariance over orientations."
+    },
+    {
+      "path": "main.cpp",
+      "line": 2248,
+      "note": "Компоненты covariance."
+    },
+    {
+      "path": "main.cpp",
+      "line": 2298,
+      "note": "Maximum moment."
+    },
+    {
+      "path": "main.cpp",
+      "line": 2400,
+      "note": "Собственная последующая 3D hysteresis стадия."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/kovesi2003",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

@@ -1,0 +1,897 @@
+{
+  "reviewed_on": "2026-11-22",
+  "scope": "Industrial XCT surface determination; selected related image-processing foundations",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "originals_status": "User requested publishing source links now and adding PDFs later; no original PDFs included.",
+  "papers": [
+    {
+      "id": "canny1986",
+      "authors": [
+        "John Canny"
+      ],
+      "year": 1986,
+      "title": "A Computational Approach to Edge Detection",
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI-8(6), 679–698",
+      "doi": "10.1109/TPAMI.1986.4767851",
+      "landing_url": "https://doi.org/10.1109/TPAMI.1986.4767851",
+      "pdf_url": null,
+      "license": "unverified",
+      "license_evidence_url": "https://doi.org/10.1109/TPAMI.1986.4767851",
+      "copy_allowed": false,
+      "access_level": "abstract",
+      "implementation_status": "baseline",
+      "code_refs": [
+        {
+          "path": "main.cpp",
+          "line": 1099,
+          "note": "Собственный 3D gradient."
+        },
+        {
+          "path": "main.cpp",
+          "line": 1279,
+          "note": "3D NMS вдоль нормали."
+        },
+        {
+          "path": "main.cpp",
+          "line": 1414,
+          "note": "Global hysteresis."
+        },
+        {
+          "path": "main.cpp",
+          "line": 1711,
+          "note": "Adaptive hysteresis."
+        },
+        {
+          "path": "main.cpp",
+          "line": 2818,
+          "note": "Реальное выполнение общего gradient/NMS в main."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/canny1986",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "otsu1979",
+      "authors": [
+        "Nobuyuki Otsu"
+      ],
+      "year": 1979,
+      "title": "A Threshold Selection Method from Gray-Level Histograms",
+      "journal": "IEEE Transactions on Systems, Man, and Cybernetics, 9(1), 62–66",
+      "doi": "10.1109/TSMC.1979.4310076",
+      "landing_url": "https://doi.org/10.1109/TSMC.1979.4310076",
+      "pdf_url": "https://skynet.ecn.purdue.edu/~ace/vip/A_Threshold_Selection_Method_from_Gray-Level_Histograms_otsu.pdf",
+      "license": "unverified",
+      "license_evidence_url": "https://doi.org/10.1109/TSMC.1979.4310076",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "implementation_status": "baseline",
+      "code_refs": [
+        {
+          "path": "main.cpp",
+          "line": 344,
+          "note": "Собственный histogram Otsu threshold."
+        },
+        {
+          "path": "main.cpp",
+          "line": 418,
+          "note": "Максимизация between-class variance."
+        },
+        {
+          "path": "main.cpp",
+          "line": 908,
+          "note": "OpenCV THRESH_OTSU для support seed."
+        },
+        {
+          "path": "experiments/surface_research/boundary_study.py",
+          "line": 73,
+          "note": "scikit-image threshold_otsu для исходной маски."
+        },
+        {
+          "path": "experiments/surface_research/right_boundary_study.py",
+          "line": 27,
+          "note": "Полный срез задаёт грубую поисковую опору."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/otsu1979",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "soille_ansoult1990",
+      "authors": [
+        "P. J. Soille",
+        "M. M. Ansoult"
+      ],
+      "year": 1990,
+      "title": "Automated basin delineation from digital elevation models using mathematical morphology",
+      "journal": "Signal Processing, 20(2), 171–182",
+      "doi": "10.1016/0165-1684(90)90127-K",
+      "landing_url": "https://doi.org/10.1016/0165-1684(90)90127-K",
+      "pdf_url": "https://people.cmm.minesparis.psl.eu/users/marcoteg/cv/publi_pdf/MM_refs/Soille/FillHoles_Soille90_1-s2.0-016516849090127K-main.pdf",
+      "license": "unverified",
+      "license_evidence_url": "https://scikit-image.org/docs/stable/api/skimage.segmentation.html#skimage.segmentation.watershed",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "implementation_status": "library",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/boundary_study.py",
+          "line": 81,
+          "note": "Старый 2D marker-controlled watershed."
+        },
+        {
+          "path": "experiments/surface_research/boundary_study.py",
+          "line": 356,
+          "note": "Старый 3D watershed на объёме."
+        },
+        {
+          "path": "experiments/surface_research/edge_seed_study.py",
+          "line": 142,
+          "note": "Новые маркеры, библиотечный watershed."
+        },
+        {
+          "path": "experiments/surface_research/envelope_method.py",
+          "line": 63,
+          "note": "Watershed для локальных envelope markers."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/soille_ansoult1990",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "grady2006",
+      "authors": [
+        "Leo Grady"
+      ],
+      "year": 2006,
+      "title": "Random Walks for Image Segmentation",
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 28(11), 1768–1783",
+      "doi": "10.1109/TPAMI.2006.233",
+      "landing_url": "https://doi.org/10.1109/TPAMI.2006.233",
+      "pdf_url": "https://leogrady.net/wp-content/uploads/2017/01/grady2006random.pdf",
+      "license": "unverified",
+      "license_evidence_url": "https://scikit-image.org/docs/stable/api/skimage.segmentation.html#skimage.segmentation.random_walker",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "implementation_status": "library",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/boundary_study.py",
+          "line": 262,
+          "note": "random_walker(beta=200, mode=cg_j, tol=1e-5)."
+        },
+        {
+          "path": "experiments/surface_research/boundary_study.py",
+          "line": 271,
+          "note": "Результат включён в список сравнительных вариантов."
+        },
+        {
+          "path": "experiments/surface_research/boundary_study.py",
+          "line": 356,
+          "note": "Объёмная ветка использует watershed, не random walker."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/grady2006",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "darbon2008",
+      "authors": [
+        "Jérôme Darbon",
+        "Alexandre Cunha",
+        "Tony F. Chan",
+        "Stanley Osher",
+        "Grant J. Jensen"
+      ],
+      "year": 2008,
+      "title": "Fast nonlocal filtering applied to electron cryomicroscopy",
+      "journal": "2008 5th IEEE International Symposium on Biomedical Imaging: From Nano to Macro, 1331–1334",
+      "doi": "10.1109/ISBI.2008.4541250",
+      "landing_url": "https://doi.org/10.1109/ISBI.2008.4541250",
+      "pdf_url": "https://ww3.math.ucla.edu/camreport/cam08-01.pdf",
+      "license": "unverified",
+      "license_evidence_url": "https://scikit-image.org/docs/stable/api/skimage.restoration.html#skimage.restoration.denoise_nl_means",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "implementation_status": "library",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/right_boundary_study.py",
+          "line": 89,
+          "note": "denoise_nl_means с явно заданным fast_mode=True."
+        },
+        {
+          "path": "experiments/surface_research/right_boundary_study.py",
+          "line": 98,
+          "note": "После предложения вызывается adaptive_refine на fit_raw."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/darbon2008",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "zuiderveld1994",
+      "authors": [
+        "Karel Zuiderveld"
+      ],
+      "year": 1994,
+      "title": "Contrast Limited Adaptive Histogram Equalization",
+      "journal": "Graphics Gems IV, chapter VIII.5, 474–485; Academic Press; book chapter",
+      "doi": null,
+      "landing_url": "https://www.cse.unr.edu/~bebis/CS474/StudentPaperPresentations/Constrast-Limited%20Adaptive%20Histogram%20Enhancement.pdf",
+      "pdf_url": "https://www.cse.unr.edu/~bebis/CS474/StudentPaperPresentations/Constrast-Limited%20Adaptive%20Histogram%20Enhancement.pdf",
+      "license": "unverified",
+      "license_evidence_url": "https://www.cse.unr.edu/~bebis/CS474/StudentPaperPresentations/Constrast-Limited%20Adaptive%20Histogram%20Enhancement.pdf",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "implementation_status": "library",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/right_boundary_study.py",
+          "line": 92,
+          "note": "2D equalize_adapthist после NLM; kernel_size=64, clip_limit=.01."
+        },
+        {
+          "path": "experiments/surface_research/right_boundary_study.py",
+          "line": 98,
+          "note": "Raw-profile refinement остаётся на исходном fit_raw."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/zuiderveld1994",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "kovesi1999",
+      "authors": [
+        "Peter Kovesi"
+      ],
+      "year": 1999,
+      "title": "Image Features from Phase Congruency",
+      "journal": "Videre: Journal of Computer Vision Research, 1(3), 1–26; MIT Press",
+      "doi": null,
+      "landing_url": "https://research-repository.uwa.edu.au/en/publications/image-features-from-phase-congruency-2/",
+      "pdf_url": "https://www.cs.rochester.edu/~brown/Videre/001/articles/v1n3001.pdf",
+      "license": "unverified",
+      "license_evidence_url": "https://research-repository.uwa.edu.au/en/publications/image-features-from-phase-congruency-2/",
+      "copy_allowed": false,
+      "access_level": "abstract",
+      "implementation_status": "baseline",
+      "code_refs": [
+        {
+          "path": "main.cpp",
+          "line": 1818,
+          "note": "Собственный Log-Gabor filter bank."
+        },
+        {
+          "path": "main.cpp",
+          "line": 1980,
+          "note": "Rayleigh noise estimation; комментарий noiseMethod=-1."
+        },
+        {
+          "path": "main.cpp",
+          "line": 2015,
+          "note": "Реальная 2D phase-congruency функция."
+        },
+        {
+          "path": "main.cpp",
+          "line": 2976,
+          "note": "Вызов функции отдельно для каждого XY-среза."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/kovesi1999",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "kovesi2003",
+      "authors": [
+        "Peter Kovesi"
+      ],
+      "year": 2003,
+      "title": "Phase Congruency Detects Corners and Edges",
+      "journal": "Digital Image Computing: Techniques and Applications 2003 (DICTA2003), volume1, 309–318; CSIRO Publishing; conference paper",
+      "doi": null,
+      "landing_url": "https://research-repository.uwa.edu.au/en/publications/phase-congruency-detects-corners-and-edges/",
+      "pdf_url": "https://www.peterkovesi.com/papers/phasecorners.pdf",
+      "license": "unverified",
+      "license_evidence_url": "https://research-repository.uwa.edu.au/en/publications/phase-congruency-detects-corners-and-edges/",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "implementation_status": "baseline",
+      "code_refs": [
+        {
+          "path": "main.cpp",
+          "line": 2235,
+          "note": "Явный комментарий Kovesi2003: covariance over orientations."
+        },
+        {
+          "path": "main.cpp",
+          "line": 2248,
+          "note": "Компоненты covariance."
+        },
+        {
+          "path": "main.cpp",
+          "line": 2298,
+          "note": "Maximum moment."
+        },
+        {
+          "path": "main.cpp",
+          "line": 2400,
+          "note": "Собственная последующая 3D hysteresis стадия."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/kovesi2003",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "busch_hausotte_2022",
+      "authors": [
+        "Matthias Busch",
+        "Tino Hausotte"
+      ],
+      "year": 2022,
+      "title": "Application of an edge detection algorithm for surface determination in industrial X-ray computed tomography",
+      "journal": "Production Engineering 16, 411–422",
+      "doi": "10.1007/s11740-021-01100-z",
+      "landing_url": "https://link.springer.com/article/10.1007/s11740-021-01100-z",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11740-021-01100-z.pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://link.springer.com/article/10.1007/s11740-021-01100-z#rightslink",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "implementation_status": "adaptation",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/edge_seed_study.py",
+          "line": 69,
+          "note": "Собственные 3D градиентные кандидаты и маркеры по сторонам перехода; не авторский Prewitt/VGStudio pipeline."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/busch_hausotte_2022",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "pirillo_et_al_2024",
+      "authors": [
+        "Federico Pirillo",
+        "Huan Shao",
+        "Stefano Petrò",
+        "Giovanni Moroni"
+      ],
+      "year": 2024,
+      "title": "A Surface Determination Technique for Dimensional and Geometrical Analysis in Industrial X-ray Computed Tomography",
+      "journal": "Nanomanufacturing and Metrology 7, article 20",
+      "doi": "10.1007/s41871-024-00239-4",
+      "landing_url": "https://link.springer.com/article/10.1007/s41871-024-00239-4",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s41871-024-00239-4.pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://link.springer.com/article/10.1007/s41871-024-00239-4#rightslink",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "implementation_status": "adaptation",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/profile_refinement.py",
+          "line": 227,
+          "note": "Локальный cubic directional fit вместо авторских 19 объёмных частных производных."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/pirillo_et_al_2024",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "lindeberg_1998",
+      "authors": [
+        "Tony Lindeberg"
+      ],
+      "year": 1998,
+      "title": "Edge Detection and Ridge Detection with Automatic Scale Selection",
+      "journal": "International Journal of Computer Vision 30, 117–156",
+      "doi": "10.1023/A:1008097225773",
+      "landing_url": "https://link.springer.com/article/10.1023/A:1008097225773",
+      "pdf_url": "https://people.kth.se/~tony/papers/cvap191.pdf",
+      "license": "Subscription publisher version; no public redistribution licence verified for author PDF",
+      "license_url": null,
+      "license_evidence_url": "https://link.springer.com/article/10.1023/A:1008097225773",
+      "copy_allowed": false,
+      "access_level": "abstract",
+      "implementation_status": "adaptation",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/right_boundary_study.py",
+          "line": 47,
+          "note": "Дискретное сравнение нормированных откликов на масштабах 1/2/4/8."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/lindeberg_1998",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "buades_coll_morel_2011",
+      "authors": [
+        "Antoni Buades",
+        "Bartomeu Coll",
+        "Jean-Michel Morel"
+      ],
+      "year": 2011,
+      "title": "Non-Local Means Denoising",
+      "journal": "Image Processing On Line 1, 208–212",
+      "doi": "10.5201/ipol.2011.bcm_nlm",
+      "landing_url": "https://www.ipol.im/pub/art/2011/bcm_nlm/",
+      "pdf_url": "https://www.ipol.im/pub/art/2011/bcm_nlm/article.pdf",
+      "license": "CC BY-NC-SA 3.0 Unported — manuscript; redistribution conditional on noncommercial use",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "license_evidence_url": "https://www.ipol.im/meta/copyright/",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "implementation_status": "library",
+      "code_refs": [
+        {
+          "path": "experiments/surface_research/right_boundary_study.py",
+          "line": 89,
+          "note": "Библиотечный 3D NLM для генерации кандидатов; координаты проверяются на исходных данных."
+        }
+      ],
+      "group": "used_in_solution",
+      "directory": "used_in_solution/buades_coll_morel_2011",
+      "reviewed_on": "2026-11-22",
+      "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "ontiveros2018_deriche",
+      "authors": [
+        "Sinué Ontiveros",
+        "Roberto Jiménez",
+        "José A. Yagüe-Fabra",
+        "Marta Torralba"
+      ],
+      "year": 2018,
+      "title": "Analysis of Surface Extraction Methods Based on Gradient Operators for Computed Tomography in Metrology Applications",
+      "journal": "Materials 11(8), 1461",
+      "doi": "10.3390/ma11081461",
+      "landing_url": "https://www.mdpi.com/1996-1944/11/8/1461",
+      "pdf_url": "https://www.mdpi.com/1996-1944/11/8/1461/pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6120033/",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "high",
+      "required_data": "TIFF",
+      "group": "other_relevant",
+      "directory": "other_relevant/ontiveros2018_deriche",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "jimenez2020_gaps",
+      "authors": [
+        "Roberto Jiménez-Pacheco",
+        "Sinué Ontiveros",
+        "José A. Yagüe-Fabra",
+        "Filippo Zanini",
+        "Simone Carmignato",
+        "José Antonio Albajez"
+      ],
+      "year": 2020,
+      "title": "Assessment of Gradient-Based Algorithm for Surface Determination in Multi-Material Gap Measurements by X ray Computed Tomography",
+      "journal": "Materials 13(24), 5650",
+      "doi": "10.3390/ma13245650",
+      "landing_url": "https://www.mdpi.com/1996-1944/13/24/5650",
+      "pdf_url": "https://www.research.unipd.it/retrieve/40ebfa30-7fb6-4d3b-8f2a-70e216a62b65/materials-13-05650.pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7764594/",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "high",
+      "required_data": "TIFF",
+      "group": "other_relevant",
+      "directory": "other_relevant/jimenez2020_gaps",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [
+        "https://www.mdpi.com/1996-1944/13/24/5650/pdf"
+      ],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "yang2022_mcw",
+      "authors": [
+        "Xiuyuan Yang",
+        "Wenjuan Sun",
+        "Claudiu L. Giusca"
+      ],
+      "year": 2022,
+      "title": "An automated surface determination approach for computed tomography",
+      "journal": "NDT & E International 131, 102697",
+      "doi": "10.1016/j.ndteint.2022.102697",
+      "landing_url": "https://doi.org/10.1016/j.ndteint.2022.102697",
+      "pdf_url": "https://eprintspublications.npl.co.uk/9521/1/eid9521.pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://www.researchgate.net/publication/362279870_An_automated_surface_determination_approach_for_computed_tomography",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "medium",
+      "required_data": "TIFF",
+      "group": "other_relevant",
+      "directory": "other_relevant/yang2022_mcw",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "li2011_bias",
+      "authors": [
+        "Chunming Li",
+        "Rui Huang",
+        "Zhaohua Ding",
+        "J. Chris Gatenby",
+        "Dimitris N. Metaxas",
+        "John C. Gore"
+      ],
+      "year": 2011,
+      "title": "A Level Set Method for Image Segmentation in the Presence of Intensity Inhomogeneities With Application to MRI",
+      "journal": "IEEE Transactions on Image Processing 20(7), 2007–2016",
+      "doi": "10.1109/TIP.2011.2146190",
+      "landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6952214/",
+      "pdf_url": "https://www.imagecomputing.org/~cmli/pdf/A%20Level%20Set%20Method%20for%20Image%20Segmentation%20in%20the%20Presence%20of%20Intensity%20Inhomogeneities%20With%20Application%20to%20MRI.pdf",
+      "license": "IEEE copyright; explicit permission for our public PDF redistribution not found",
+      "license_url": "https://www.ieee.org/publications/rights/",
+      "license_evidence_url": "https://www.imagecomputing.org/~cmli/pdf/A%20Level%20Set%20Method%20for%20Image%20Segmentation%20in%20the%20Presence%20of%20Intensity%20Inhomogeneities%20With%20Application%20to%20MRI.pdf",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "priority": "high",
+      "required_data": "TIFF",
+      "group": "other_relevant",
+      "directory": "other_relevant/li2011_bias",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "li2006_optnet",
+      "authors": [
+        "Kang Li",
+        "Xiaodong Wu",
+        "Danny Z. Chen",
+        "Milan Sonka"
+      ],
+      "year": 2006,
+      "title": "Optimal Surface Segmentation in Volumetric Images—A Graph-Theoretic Approach",
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence 28(1), 119–134",
+      "doi": "10.1109/TPAMI.2006.19",
+      "landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2646122/",
+      "pdf_url": "https://www.cs.cmu.edu/~kangli/doc/papers/optnet-pami.pdf",
+      "license": "IEEE copyright; explicit permission for our public PDF redistribution not found",
+      "license_url": "https://www.ieee.org/publications/rights/",
+      "license_evidence_url": "https://www.cs.cmu.edu/~kangli/doc/papers/optnet-pami.pdf",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "priority": "high",
+      "required_data": "TIFF",
+      "group": "other_relevant",
+      "directory": "other_relevant/li2006_optnet",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "ketcham2019_pvb",
+      "authors": [
+        "R. A. Ketcham",
+        "A. S. Mote"
+      ],
+      "year": 2019,
+      "title": "Accurate Measurement of Small Features in X-Ray CT Data Volumes, Demonstrated Using Gold Grains",
+      "journal": "Journal of Geophysical Research: Solid Earth 124(4), 3508–3529",
+      "doi": "10.1029/2018JB017083",
+      "landing_url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB017083",
+      "pdf_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2018JB017083",
+      "license": "©2019 American Geophysical Union. All Rights Reserved.",
+      "license_url": "https://www.agu.org/publications/authors/policies-and-permissions",
+      "license_evidence_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2018JB017083",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "priority": "medium",
+      "required_data": "calibration",
+      "group": "other_relevant",
+      "directory": "other_relevant/ketcham2019_pvb",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "reiter2019_bhc",
+      "authors": [
+        "Michael Reiter",
+        "Fabrício Borges de Oliveira",
+        "Markus Bartscher",
+        "Christian Gusenbauer",
+        "Johann Kastner"
+      ],
+      "year": 2019,
+      "title": "Case Study of Empirical Beam Hardening Correction Methods for Dimensional X-ray Computed Tomography Using a Dedicated Multi-material Reference Standard",
+      "journal": "Journal of Nondestructive Evaluation 38, 10",
+      "doi": "10.1007/s10921-018-0548-3",
+      "landing_url": "https://link.springer.com/article/10.1007/s10921-018-0548-3",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10921-018-0548-3.pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://link.springer.com/article/10.1007/s10921-018-0548-3",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "medium",
+      "required_data": "projections",
+      "group": "other_relevant",
+      "directory": "other_relevant/reiter2019_bhc",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "lifton2021_spectrum",
+      "authors": [
+        "Joseph J. Lifton",
+        "Andrew A. Malcolm"
+      ],
+      "year": 2021,
+      "title": "Estimating the Product of the X-ray Spectrum and Quantum Detection Efficiency of a CT System and Its Application to Beam Hardening Correction",
+      "journal": "Sensors 21(9), 3284",
+      "doi": "10.3390/s21093284",
+      "landing_url": "https://www.mdpi.com/1424-8220/21/9/3284",
+      "pdf_url": "https://eprints.soton.ac.uk/499577/1/sensors-21-03284.pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8126163/",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "medium",
+      "required_data": "calibration",
+      "group": "other_relevant",
+      "directory": "other_relevant/lifton2021_spectrum",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [
+        "https://www.mdpi.com/1424-8220/21/9/3284/pdf"
+      ],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "gustschin2019_pixelwise",
+      "authors": [
+        "N. Gustschin",
+        "A. Gustschin",
+        "F. M. Epple",
+        "S. Allner",
+        "K. Achterhold",
+        "J. Herzen",
+        "F. Pfeiffer"
+      ],
+      "year": 2019,
+      "title": "Signal-to-thickness calibration and pixel-wise interpolation for beam-hardening artefact reduction in microCT",
+      "journal": "EPL 125, 38003",
+      "doi": "10.1209/0295-5075/125/38003",
+      "landing_url": "https://doi.org/10.1209/0295-5075/125/38003",
+      "pdf_url": "https://mediatum.ub.tum.de/doc/1538476/1538476.pdf",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "license_evidence_url": "https://mediatum.ub.tum.de/doc/1538476/1538476.pdf",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "medium",
+      "required_data": "calibration",
+      "group": "other_relevant",
+      "directory": "other_relevant/gustschin2019_pixelwise",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "mohan2020_saber",
+      "authors": [
+        "K. Aditya Mohan",
+        "Robert M. Panas",
+        "Jefferson A. Cuadra"
+      ],
+      "year": 2020,
+      "title": "SABER: A Systems Approach to Blur Estimation and Reduction in X-ray Imaging",
+      "journal": "IEEE Transactions on Image Processing 29, 7751–7764",
+      "doi": "10.1109/TIP.2020.3006339",
+      "landing_url": "https://arxiv.org/abs/1905.03935",
+      "pdf_url": "https://arxiv.org/pdf/1905.03935v2",
+      "license": "arXiv non-exclusive distribution license for the verified author PDF",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html",
+      "license_evidence_url": "https://arxiv.org/abs/1905.03935",
+      "copy_allowed": false,
+      "access_level": "full_text",
+      "priority": "medium",
+      "required_data": "calibration",
+      "group": "other_relevant",
+      "directory": "other_relevant/mohan2020_saber",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "yang2024_bidirectional",
+      "authors": [
+        "Xiuyuan Yang",
+        "Wenjuan Sun",
+        "Claudiu L. Giusca"
+      ],
+      "year": 2024,
+      "title": "Surface determination algorithm for accurate XCT bidirectional length measurements",
+      "journal": "Precision Engineering 85, 40–47",
+      "doi": "10.1016/j.precisioneng.2023.09.003",
+      "landing_url": "https://www.sciencedirect.com/science/article/pii/S0141635923001599",
+      "pdf_url": null,
+      "license": "No public redistribution licence verified",
+      "license_url": null,
+      "license_evidence_url": "https://doi.org/10.1016/j.precisioneng.2023.09.003",
+      "copy_allowed": false,
+      "access_level": "abstract",
+      "priority": "medium",
+      "required_data": "calibration",
+      "group": "other_relevant",
+      "directory": "other_relevant/yang2024_bidirectional",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "licence_not_cleared_for_repository",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "pirillo2025_impact",
+      "authors": [
+        "Federico Pirillo",
+        "Huan Shao",
+        "Stefano Petrò",
+        "Giovanni Moroni"
+      ],
+      "year": 2025,
+      "title": "Impact of surface determination techniques on dimensional and geometrical metrology using X-ray computed tomography",
+      "journal": "Materials Research Proceedings 57, 64–71",
+      "doi": "10.21741/9781644903735-8",
+      "landing_url": "https://mrforum.com/product/9781644903735-8/",
+      "pdf_url": "https://re.public.polimi.it/retrieve/05d98dcf-d7ad-40d1-bb0f-2cfbfe5f80db/Impact%20of%20surface%20determination%20techniques%20on%20dimensional%20and%20geometrical%20metrology%20using%20X-ray%20computed%20tomography.pdf",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "license_evidence_url": "https://mrforum.com/product/9781644903735-8/",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "high",
+      "required_data": "calibration",
+      "group": "other_relevant",
+      "directory": "other_relevant/pirillo2025_impact",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "alternative_pdf_urls": [],
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    },
+    {
+      "id": "shao2025_comparison",
+      "authors": [
+        "Huan Shao",
+        "Federico Pirillo",
+        "Stefano Petrò",
+        "Giovanni Moroni"
+      ],
+      "year": 2025,
+      "title": "Comparative Analysis of Surface Determination Techniques in Coordinate Metrology with X-Ray Computed Tomography",
+      "journal": "International Journal of Automation Technology 19(6), 1016–1025",
+      "doi": "10.20965/ijat.2025.p1016",
+      "landing_url": "https://www.fujipress.jp/ijat/au/ijate001900061016/",
+      "pdf_url": "https://re.public.polimi.it/bitstream/11311/1299471/1/Comparative%20Analysis%20of%20Surface%20Determination%20Techniques%20in%20Coordinate%20Metrology%20with%20X-Ray%20Computed%20Tomography.pdf",
+      "alternative_pdf_urls": [
+        "https://re.public.polimi.it/retrieve/559ba963-6022-40f7-b70f-8805219cf61a/Comparative%20Analysis%20of%20Surface%20Determination%20Techniques%20in%20Coordinate%20Metrology%20with%20X-Ray%20Computed%20Tomography.pdf"
+      ],
+      "license": "CC BY-ND 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "license_evidence_url": "https://www.fujipress.jp/ijat/au/ijate001900061016/",
+      "copy_allowed": true,
+      "access_level": "full_text",
+      "priority": "high",
+      "required_data": "calibration",
+      "group": "other_relevant",
+      "directory": "other_relevant/shao2025_comparison",
+      "reviewed_on": "2026-11-22",
+      "code_commit": null,
+      "implementation_status": "not_implemented",
+      "local_copy_status": "deferred_by_user",
+      "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+    }
+  ]
+}

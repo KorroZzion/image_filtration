@@ -1,0 +1,34 @@
+{
+  "id": "buades_coll_morel_2011",
+  "authors": [
+    "Antoni Buades",
+    "Bartomeu Coll",
+    "Jean-Michel Morel"
+  ],
+  "year": 2011,
+  "title": "Non-Local Means Denoising",
+  "journal": "Image Processing On Line 1, 208–212",
+  "doi": "10.5201/ipol.2011.bcm_nlm",
+  "landing_url": "https://www.ipol.im/pub/art/2011/bcm_nlm/",
+  "pdf_url": "https://www.ipol.im/pub/art/2011/bcm_nlm/article.pdf",
+  "license": "CC BY-NC-SA 3.0 Unported — manuscript; redistribution conditional on noncommercial use",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "license_evidence_url": "https://www.ipol.im/meta/copyright/",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "implementation_status": "library",
+  "code_refs": [
+    {
+      "path": "experiments/surface_research/right_boundary_study.py",
+      "line": 89,
+      "note": "Библиотечный 3D NLM для генерации кандидатов; координаты проверяются на исходных данных."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/buades_coll_morel_2011",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

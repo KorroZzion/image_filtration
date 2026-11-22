@@ -1,0 +1,29 @@
+{
+  "id": "yang2024_bidirectional",
+  "authors": [
+    "Xiuyuan Yang",
+    "Wenjuan Sun",
+    "Claudiu L. Giusca"
+  ],
+  "year": 2024,
+  "title": "Surface determination algorithm for accurate XCT bidirectional length measurements",
+  "journal": "Precision Engineering 85, 40–47",
+  "doi": "10.1016/j.precisioneng.2023.09.003",
+  "landing_url": "https://www.sciencedirect.com/science/article/pii/S0141635923001599",
+  "pdf_url": null,
+  "license": "No public redistribution licence verified",
+  "license_url": null,
+  "license_evidence_url": "https://doi.org/10.1016/j.precisioneng.2023.09.003",
+  "copy_allowed": false,
+  "access_level": "abstract",
+  "priority": "medium",
+  "required_data": "calibration",
+  "group": "other_relevant",
+  "directory": "other_relevant/yang2024_bidirectional",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

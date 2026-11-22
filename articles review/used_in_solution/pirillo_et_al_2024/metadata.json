@@ -1,0 +1,35 @@
+{
+  "id": "pirillo_et_al_2024",
+  "authors": [
+    "Federico Pirillo",
+    "Huan Shao",
+    "Stefano Petrò",
+    "Giovanni Moroni"
+  ],
+  "year": 2024,
+  "title": "A Surface Determination Technique for Dimensional and Geometrical Analysis in Industrial X-ray Computed Tomography",
+  "journal": "Nanomanufacturing and Metrology 7, article 20",
+  "doi": "10.1007/s41871-024-00239-4",
+  "landing_url": "https://link.springer.com/article/10.1007/s41871-024-00239-4",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s41871-024-00239-4.pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://link.springer.com/article/10.1007/s41871-024-00239-4#rightslink",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "implementation_status": "adaptation",
+  "code_refs": [
+    {
+      "path": "experiments/surface_research/profile_refinement.py",
+      "line": 227,
+      "note": "Локальный cubic directional fit вместо авторских 19 объёмных частных производных."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/pirillo_et_al_2024",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

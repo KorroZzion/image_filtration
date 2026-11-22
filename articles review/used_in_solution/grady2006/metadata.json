@@ -1,0 +1,41 @@
+{
+  "id": "grady2006",
+  "authors": [
+    "Leo Grady"
+  ],
+  "year": 2006,
+  "title": "Random Walks for Image Segmentation",
+  "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 28(11), 1768–1783",
+  "doi": "10.1109/TPAMI.2006.233",
+  "landing_url": "https://doi.org/10.1109/TPAMI.2006.233",
+  "pdf_url": "https://leogrady.net/wp-content/uploads/2017/01/grady2006random.pdf",
+  "license": "unverified",
+  "license_evidence_url": "https://scikit-image.org/docs/stable/api/skimage.segmentation.html#skimage.segmentation.random_walker",
+  "copy_allowed": false,
+  "access_level": "full_text",
+  "implementation_status": "library",
+  "code_refs": [
+    {
+      "path": "experiments/surface_research/boundary_study.py",
+      "line": 262,
+      "note": "random_walker(beta=200, mode=cg_j, tol=1e-5)."
+    },
+    {
+      "path": "experiments/surface_research/boundary_study.py",
+      "line": 271,
+      "note": "Результат включён в список сравнительных вариантов."
+    },
+    {
+      "path": "experiments/surface_research/boundary_study.py",
+      "line": 356,
+      "note": "Объёмная ветка использует watershed, не random walker."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/grady2006",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

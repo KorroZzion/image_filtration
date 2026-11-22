@@ -1,0 +1,46 @@
+{
+  "id": "kovesi1999",
+  "authors": [
+    "Peter Kovesi"
+  ],
+  "year": 1999,
+  "title": "Image Features from Phase Congruency",
+  "journal": "Videre: Journal of Computer Vision Research, 1(3), 1–26; MIT Press",
+  "doi": null,
+  "landing_url": "https://research-repository.uwa.edu.au/en/publications/image-features-from-phase-congruency-2/",
+  "pdf_url": "https://www.cs.rochester.edu/~brown/Videre/001/articles/v1n3001.pdf",
+  "license": "unverified",
+  "license_evidence_url": "https://research-repository.uwa.edu.au/en/publications/image-features-from-phase-congruency-2/",
+  "copy_allowed": false,
+  "access_level": "abstract",
+  "implementation_status": "baseline",
+  "code_refs": [
+    {
+      "path": "main.cpp",
+      "line": 1818,
+      "note": "Собственный Log-Gabor filter bank."
+    },
+    {
+      "path": "main.cpp",
+      "line": 1980,
+      "note": "Rayleigh noise estimation; комментарий noiseMethod=-1."
+    },
+    {
+      "path": "main.cpp",
+      "line": 2015,
+      "note": "Реальная 2D phase-congruency функция."
+    },
+    {
+      "path": "main.cpp",
+      "line": 2976,
+      "note": "Вызов функции отдельно для каждого XY-среза."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/kovesi1999",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

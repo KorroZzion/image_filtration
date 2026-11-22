@@ -1,0 +1,34 @@
+{
+  "id": "jimenez2020_gaps",
+  "authors": [
+    "Roberto Jiménez-Pacheco",
+    "Sinué Ontiveros",
+    "José A. Yagüe-Fabra",
+    "Filippo Zanini",
+    "Simone Carmignato",
+    "José Antonio Albajez"
+  ],
+  "year": 2020,
+  "title": "Assessment of Gradient-Based Algorithm for Surface Determination in Multi-Material Gap Measurements by X ray Computed Tomography",
+  "journal": "Materials 13(24), 5650",
+  "doi": "10.3390/ma13245650",
+  "landing_url": "https://www.mdpi.com/1996-1944/13/24/5650",
+  "pdf_url": "https://www.research.unipd.it/retrieve/40ebfa30-7fb6-4d3b-8f2a-70e216a62b65/materials-13-05650.pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7764594/",
+  "copy_allowed": true,
+  "access_level": "full_text",
+  "priority": "high",
+  "required_data": "TIFF",
+  "group": "other_relevant",
+  "directory": "other_relevant/jimenez2020_gaps",
+  "reviewed_on": "2026-11-22",
+  "code_commit": null,
+  "implementation_status": "not_implemented",
+  "alternative_pdf_urls": [
+    "https://www.mdpi.com/1996-1944/13/24/5650/pdf"
+  ],
+  "local_copy_status": "deferred_by_user",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

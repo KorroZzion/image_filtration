@@ -1,0 +1,51 @@
+{
+  "id": "canny1986",
+  "authors": [
+    "John Canny"
+  ],
+  "year": 1986,
+  "title": "A Computational Approach to Edge Detection",
+  "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI-8(6), 679–698",
+  "doi": "10.1109/TPAMI.1986.4767851",
+  "landing_url": "https://doi.org/10.1109/TPAMI.1986.4767851",
+  "pdf_url": null,
+  "license": "unverified",
+  "license_evidence_url": "https://doi.org/10.1109/TPAMI.1986.4767851",
+  "copy_allowed": false,
+  "access_level": "abstract",
+  "implementation_status": "baseline",
+  "code_refs": [
+    {
+      "path": "main.cpp",
+      "line": 1099,
+      "note": "Собственный 3D gradient."
+    },
+    {
+      "path": "main.cpp",
+      "line": 1279,
+      "note": "3D NMS вдоль нормали."
+    },
+    {
+      "path": "main.cpp",
+      "line": 1414,
+      "note": "Global hysteresis."
+    },
+    {
+      "path": "main.cpp",
+      "line": 1711,
+      "note": "Adaptive hysteresis."
+    },
+    {
+      "path": "main.cpp",
+      "line": 2818,
+      "note": "Реальное выполнение общего gradient/NMS в main."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/canny1986",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}

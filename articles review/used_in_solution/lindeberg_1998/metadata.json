@@ -1,0 +1,32 @@
+{
+  "id": "lindeberg_1998",
+  "authors": [
+    "Tony Lindeberg"
+  ],
+  "year": 1998,
+  "title": "Edge Detection and Ridge Detection with Automatic Scale Selection",
+  "journal": "International Journal of Computer Vision 30, 117–156",
+  "doi": "10.1023/A:1008097225773",
+  "landing_url": "https://link.springer.com/article/10.1023/A:1008097225773",
+  "pdf_url": "https://people.kth.se/~tony/papers/cvap191.pdf",
+  "license": "Subscription publisher version; no public redistribution licence verified for author PDF",
+  "license_url": null,
+  "license_evidence_url": "https://link.springer.com/article/10.1023/A:1008097225773",
+  "copy_allowed": false,
+  "access_level": "abstract",
+  "implementation_status": "adaptation",
+  "code_refs": [
+    {
+      "path": "experiments/surface_research/right_boundary_study.py",
+      "line": 47,
+      "note": "Дискретное сравнение нормированных откликов на масштабах 1/2/4/8."
+    }
+  ],
+  "group": "used_in_solution",
+  "directory": "used_in_solution/lindeberg_1998",
+  "reviewed_on": "2026-11-22",
+  "code_commit": "803ce7f71ee49d1c5b8d38c45fcebc74bda6d283",
+  "alternative_pdf_urls": [],
+  "local_copy_status": "licence_not_cleared_for_repository",
+  "local_copy_note": "PDF отсутствует. После проверки блокировки сети пользователь выбрал публикацию со ссылками; оригиналы добавляются позднее."
+}
